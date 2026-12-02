@@ -245,16 +245,6 @@
       "starter": false,
       "description": "Shared build-specific Unity hooks for camera, lighting, and meshes.",
       "dependencies": []
-    },
-    {
-      "id": "catalog-test",
-      "name": "Catalog Test",
-      "version": "1.0.0",
-      "file": "catalog-test.js",
-      "sha256": "d5c02e27fcac9a38944203a67d5879732c9123cba1904708f0115bb1ec57303d",
-      "starter": false,
-      "description": "A sample mod for checking catalog downloads. Run /catalogtest after installing.",
-      "dependencies": []
     }
   ]
 }
