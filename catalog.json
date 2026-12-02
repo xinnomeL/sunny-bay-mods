@@ -1,0 +1,250 @@
+{
+  "format": 1,
+  "mods": [
+    {
+      "id": "debug",
+      "name": "Debug overlay",
+      "version": "1.0.1",
+      "file": "debug.js",
+      "sha256": "b77813965f83a7c697e4dfab61b8832c2c84663bfb53a3aef5c17c773605b549",
+      "starter": true,
+      "description": "F3 toggles a read-only overlay with live diagnostics and saved game stats.",
+      "dependencies": []
+    },
+    {
+      "id": "discord",
+      "name": "Discord presence",
+      "version": "1.1.0",
+      "file": "discord.js",
+      "sha256": "7b0e17690aaddd50128d46c90fb96069664e828a1ccbf6430fd198cba8ff7fae",
+      "starter": true,
+      "description": "Shows the latest speedrun split or your mission count and coins on Discord. Turn off with --no-rpc.",
+      "dependencies": []
+    },
+    {
+      "id": "mouse-lock",
+      "name": "Mouse lock",
+      "version": "1.0.0",
+      "file": "mouse-lock.js",
+      "sha256": "85f824b30c2b02d3398490b02afbb6a904a8c0ed8b42a03f57586bee9d83c9ed",
+      "starter": true,
+      "description": "Mouse is locked by default. Hold the unlock key (Alt/Option) to use menus.",
+      "dependencies": []
+    },
+    {
+      "id": "no-ads",
+      "name": "No ads",
+      "version": "1.0.0",
+      "file": "no-ads.js",
+      "sha256": "77d1b1d1b5fc67bdef6aa4ba0610b47858be40aa7e523387c08dba5a98f629b5",
+      "starter": true,
+      "description": "Ads open, reward and close instantly so they can never softlock the game.",
+      "dependencies": []
+    },
+    {
+      "id": "no-music",
+      "name": "No music",
+      "version": "1.0.0",
+      "file": "no-music.js",
+      "sha256": "4382b55456b75b1822f1a2ab513c220cb9a6904eaf5f81d66e334954485e556b",
+      "starter": true,
+      "description": "With --no-music, the game starts with music off (effects stay on). Your own setting is put back when it saves.",
+      "dependencies": []
+    },
+    {
+      "id": "speedrun",
+      "name": "Speedrun",
+      "version": "1.4.0",
+      "file": "speedrun.js",
+      "sha256": "6de8d8af5ef49f88ec4aeb0221bb43a8084bd07e9adfb99ff7598599018a50b6",
+      "starter": true,
+      "description": "Timer, split summaries, personal bests, and mission practice.",
+      "dependencies": []
+    },
+    {
+      "id": "volume",
+      "name": "Master volume",
+      "version": "1.1.0",
+      "file": "volume.js",
+      "sha256": "02339c6d85c383799bc6a82f00049b92427c21e07dfcfb5f0dfaac5975bc4ff8",
+      "starter": true,
+      "description": "Adjust master volume with [ and ] or /volume 0–100. The setting is saved.",
+      "dependencies": []
+    },
+    {
+      "id": "better-cars",
+      "name": "Better Cars",
+      "version": "0.9.0",
+      "file": "better-cars.js",
+      "sha256": "bf4b4e2b36406a3574b0165521cef6fd39f998b2d5e2b95b4858dd41adfbb628",
+      "starter": false,
+      "description": "Automatically replaces supported cars with edited models.",
+      "dependencies": [
+        "unity-hook-api"
+      ]
+    },
+    {
+      "id": "better-mouse-lock",
+      "name": "Better Mouse Lock",
+      "version": "0.2.0",
+      "file": "better-mouse-lock.js",
+      "sha256": "9c680eec1aadd6b77764c7ccbadad168401513d4f3ee9cf98abd9ae843f2aeb0",
+      "starter": false,
+      "description": "Locks the mouse during gameplay and releases it for menus and the map.",
+      "dependencies": [
+        "unity-hook-api"
+      ]
+    },
+    {
+      "id": "car-exporter",
+      "name": "Car Mesh Tools",
+      "version": "0.3.0",
+      "file": "car-exporter.js",
+      "sha256": "3df14ac292451a77223dd2c6dbd5883f5dfc8d139ced047583361ed9bffce3dc",
+      "starter": false,
+      "description": "Export and import the current car's OBJ geometry and UVs.",
+      "dependencies": [
+        "unity-hook-api"
+      ]
+    },
+    {
+      "id": "cinematic",
+      "name": "Cinematic camera test",
+      "version": "0.4.1",
+      "file": "cinematic.js",
+      "sha256": "2b8cf10cf693eb4415a5453c94e2572e2220c7f5a573851e5af7f46d8e8e7f4e",
+      "starter": false,
+      "description": "U toggles freecam. F1 toggles cinematic HUD hiding.",
+      "dependencies": [
+        "unity-hook-api"
+      ]
+    },
+    {
+      "id": "commands-plus",
+      "name": "Commands+",
+      "version": "0.5.1",
+      "file": "commands-plus.js",
+      "sha256": "0dd741540c2f3f82678686602b63cb5a7706102544ca5a76b85b097b87f0de1d",
+      "starter": false,
+      "description": "Spawn vehicles, pedestrians, traffic, and props with /spawn. Fly with /fly.",
+      "dependencies": [
+        "unity-hook-api"
+      ]
+    },
+    {
+      "id": "ghosts-api",
+      "name": "Ghosts API",
+      "version": "1.1.1",
+      "file": "ghosts-api.js",
+      "sha256": "bdefbb2d9c70c4656f9f258fcc13edfe405818da384d1813583c713056aaa11c",
+      "starter": false,
+      "description": "Samples local actors and renders collision-free ghosts for other mods.",
+      "dependencies": [
+        "unity-hook-api"
+      ]
+    },
+    {
+      "id": "map-exporter",
+      "name": "Map Exporter",
+      "version": "0.1.0",
+      "file": "map-exporter.js",
+      "sha256": "b2ab1fe5ed860fde37119ec3e8317aec51b6809aa8d458b05e0cbd6b1c405870",
+      "starter": false,
+      "description": "Export the active city's static mesh geometry and readable diffuse textures as GLB.",
+      "dependencies": [
+        "unity-hook-api"
+      ]
+    },
+    {
+      "id": "multiplayer",
+      "name": "Multiplayer ghosts",
+      "version": "1.2.0",
+      "file": "multiplayer.js",
+      "sha256": "a218ecc694208de52bc71cf2125f4a8246bfd3c945b3bc8eabea91599d63ebac",
+      "starter": false,
+      "description": "Share collision-free ghosts in private rooms for up to four racers.",
+      "dependencies": [
+        "ghosts-api"
+      ],
+      "host": {
+        "file": "multiplayer-connection.js",
+        "sha256": "341c070ec0fe50c8a31c8f1d0e18c88bddb0951b6f6b389318f7acbef3d0a7bd"
+      }
+    },
+    {
+      "id": "obj-to-car",
+      "name": "OBJ to Car",
+      "version": "0.1.8",
+      "file": "obj-to-car.js",
+      "sha256": "4a0e6cfc8730f576d25246dbba5bd67df0df3f13f6afc268595a6d8752fe40da",
+      "starter": false,
+      "description": "Load custom vehicles from folders in config/obj-to-car.",
+      "dependencies": [
+        "commands-plus",
+        "unity-hook-api"
+      ]
+    },
+    {
+      "id": "replay-probe",
+      "name": "Replay",
+      "version": "1.0.0",
+      "file": "replay.js",
+      "sha256": "81857cbdfe17cc787a6fe7574f0e8afe25f5070664262583b6fcab0eca2e2b90",
+      "starter": false,
+      "description": "Record and play local and speedrun ghost replays.",
+      "dependencies": [
+        "ghosts-api"
+      ],
+      "host": {
+        "file": "speedrun-replays.js",
+        "sha256": "619c6bc28930b9d3a4b2741aa1706607b1faf89860a660dff7a7508f0d23b3a8"
+      }
+    },
+    {
+      "id": "shader-loader",
+      "name": "Shader Loader",
+      "version": "0.3.0",
+      "file": "shader-loader.js",
+      "sha256": "044caa89b31f39d81cb74b0e84ad24e023c1c3b00280a04ec4c37587e3d91090",
+      "starter": false,
+      "description": "Loads shaderpacks from ZIP files. Use /shaders for controls.",
+      "dependencies": [],
+      "host": {
+        "file": "shaderpack-store.js",
+        "sha256": "d92ad5dc2f1b666000471bd3836475b8f55dad9047e7c3681ed4b11e2d24f74e"
+      }
+    },
+    {
+      "id": "texture-exporter",
+      "name": "Texture Exporter",
+      "version": "0.2.0",
+      "file": "texture-exporter.js",
+      "sha256": "4a80cf3e56de2207bcd65dcbe6fcac2d947b2101558b38bdbaf173fb52f26c1a",
+      "starter": false,
+      "description": "Record loaded 2D textures and export PNG batches for texture pack experiments.",
+      "dependencies": []
+    },
+    {
+      "id": "ui-customization",
+      "name": "UI Customization",
+      "version": "0.16.3",
+      "file": "ui-customization.js",
+      "sha256": "c6cd5821cd427fd12e0cb2ed98a679d518c9db5912c0b7ab8e5f09ddb92a95c7",
+      "starter": false,
+      "description": "Customize Unity HUD panels with per-element JSON settings.",
+      "dependencies": [
+        "unity-hook-api"
+      ]
+    },
+    {
+      "id": "unity-hook-api",
+      "name": "Unity Hook API",
+      "version": "1.2.48",
+      "file": "unity-hook-api.js",
+      "sha256": "9bffc2d265ba7ebc235648bdb846b676e1792f2d983c467955b5a280fdf574dd",
+      "starter": false,
+      "description": "Shared build-specific Unity hooks for camera, lighting, and meshes.",
+      "dependencies": []
+    }
+  ]
+}
